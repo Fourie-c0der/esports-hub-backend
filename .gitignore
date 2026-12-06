@@ -1,0 +1,25 @@
+# Bundler and editor-generated Ruby environment.
+/.bundle/
+/.ruby-lsp/
+
+# Local environment variables and private keys.
+/.env
+/.env.*
+!/.env.example
+/config/master.key
+/config/credentials/*.key
+
+# Runtime files. Ignore rules do not untrack existing repository files.
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+!/tmp/pids/
+/tmp/pids/*
+!/tmp/pids/.keep
+
+# Local uploads and editor/OS files.
+/storage/*
+!/storage/.keep
+.DS_Store
+Thumbs.db
